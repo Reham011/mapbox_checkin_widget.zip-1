@@ -1,0 +1,1 @@
+# mapbox_checkin_widget.zip-1
